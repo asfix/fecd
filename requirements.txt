@@ -1,0 +1,11 @@
+# versions used in the study (Python 3.12.7)
+torch==2.7.0
+torchvision==0.22.0
+albumentations==2.0.8
+numpy==1.26.4
+# other packages: recent versions work
+pandas
+scipy
+scikit-learn
+matplotlib
+pillow
