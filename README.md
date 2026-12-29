@@ -1,7 +1,7 @@
 # FECD classification in in vivo confocal microscopy images
 
-Code for the paper *Automated Fuchs Endothelial Dystrophy Detection Using EfficientNet Models and In Vivo Confocal
-Microscopy* (manuscript under revision).
+Code for the paper *Automated Classification of Fuchs Endothelial Corneal Dystrophy Using EfficientNet Models and
+In Vivo Confocal Microscopy* (manuscript under revision).
 
 Eleven ImageNet-pretrained EfficientNet models (B0–B7, V2-S, V2-M, V2-L) are fine-tuned to separate endothelial images
 of patients with Fuchs endothelial corneal dystrophy (FECD) from images of healthy controls. The code trains all models
@@ -36,11 +36,14 @@ and the groups differ in age. See the paper for the age analysis and the limitat
 fecd_cv.py         training, evaluation, tables, heatmaps
 splits.csv         training / inner validation / test role of every participant in the five folds
 requirements.txt
-data/              images and metadata (see below)
+data/              images and metadata (not included, see below)
 results/           predictions of all models and the tables of the paper
 ```
 
 ## Data
+
+The images and participant data are not part of this repository. They are available from the corresponding author of
+the paper on reasonable request. The files are expected in this form:
 
 ```
 data/
